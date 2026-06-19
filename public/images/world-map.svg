@@ -1,0 +1,33 @@
+<svg width="760" height="450" viewBox="0 0 760 450" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">World delivery map</title>
+  <desc id="desc">Illustration of global spice delivery routes.</desc>
+  <rect width="760" height="450" rx="28" fill="#FFF7E8"/>
+  <path d="M96 166c45-38 105-43 151-10 36 26 82 19 124 6 64-20 112 0 154 32 44 34 90 36 139 16" stroke="#8B0000" stroke-width="3" stroke-dasharray="9 12" opacity=".28"/>
+  <path d="M118 273c74 18 127 5 169-28 41-32 89-39 142-10 65 35 126 45 202-1" stroke="#228B22" stroke-width="3" stroke-dasharray="8 12" opacity=".3"/>
+  <g fill="#E7CFA8">
+    <path d="M103 143c37-28 92-38 126-18 20 11 18 34-2 43-31 15-84 8-119 28-20 12-49 0-45-22 2-12 18-22 40-31Z"/>
+    <path d="M286 128c55-28 112-25 148 6 22 19 12 45-17 49-42 6-79-18-119-5-32 10-67-30-12-50Z"/>
+    <path d="M494 114c50-17 112-3 142 29 18 19 9 48-22 48-39 0-75-31-118-20-33 9-55-38-2-57Z"/>
+    <path d="M196 258c45-27 93-27 131-6 24 13 27 38 3 52-36 22-91 4-128 26-31 18-66-40-6-72Z"/>
+    <path d="M407 262c63-31 130-20 177 16 26 20 19 51-15 57-50 9-97-27-153-4-37 15-78-35-9-69Z"/>
+  </g>
+  <g>
+    <circle cx="180" cy="172" r="12" fill="#FF9933"/>
+    <circle cx="180" cy="172" r="22" stroke="#FF9933" opacity=".28"/>
+    <circle cx="386" cy="165" r="12" fill="#8B0000"/>
+    <circle cx="386" cy="165" r="22" stroke="#8B0000" opacity=".25"/>
+    <circle cx="590" cy="184" r="12" fill="#228B22"/>
+    <circle cx="590" cy="184" r="22" stroke="#228B22" opacity=".25"/>
+    <circle cx="314" cy="296" r="12" fill="#228B22"/>
+    <circle cx="314" cy="296" r="22" stroke="#228B22" opacity=".25"/>
+    <circle cx="537" cy="313" r="12" fill="#FF9933"/>
+    <circle cx="537" cy="313" r="22" stroke="#FF9933" opacity=".28"/>
+  </g>
+  <g fill="#8B0000" opacity=".9">
+    <path d="M668 96c21 0 38 17 38 38s-17 38-38 38-38-17-38-38 17-38 38-38Zm0 17c-12 0-21 9-21 21s9 21 21 21 21-9 21-21-9-21-21-21Z"/>
+    <path d="M667 123h3v21h-3z"/>
+    <path d="M657 133h22v3h-22z"/>
+  </g>
+  <text x="52" y="397" fill="#2B1710" font-family="Arial, sans-serif" font-size="22" font-weight="800">Worldwide organic spice delivery</text>
+  <text x="52" y="424" fill="#6B5B4B" font-family="Arial, sans-serif" font-size="14">International shipping, quality-tested batches, and safe packaging.</text>
+</svg>
